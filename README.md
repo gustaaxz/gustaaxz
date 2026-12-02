@@ -2,31 +2,31 @@
 
   <h2>Gustavo Schmitt Hatschbach</h2>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;duration=3000&amp;pause=1800&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=32&amp;lines=Desenvolvimento+Front-End;Interfaces+simples.+C%C3%B3digo+em+evolu%C3%A7%C3%A3o." width="520" alt="Desenvolvimento Front-End. Interfaces simples. Código em evolução." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;duration=3000&amp;pause=1800&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=32&amp;lines=Front-End+Development;Clear+interfaces.+Code+in+progress." width="520" alt="Front-End Development. Clear interfaces. Code in progress." />
 
   <p>
     <a href="https://www.linkedin.com/in/gustavosch"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge" alt="LinkedIn" /></a>
-    <a href="mailto:contatogustavosh@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" alt="E-mail" /></a>
+    <a href="mailto:contatogustavosh@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" alt="Email" /></a>
     <a href="https://x.com/gustaaazxx"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=58A6FF" alt="X" /></a>
   </p>
 
 </div>
 
-### Sobre mim
+### About Me
 
-Atualmente, curso Desenvolvimento de Sistemas para Web no **CentroWEG** e tenho como objetivo profissional me tornar **Desenvolvedor Front-End**, criando interfaces que unam funcionalidade, clareza e uma boa experiência de uso.
+I am currently studying Web Systems Development at **CentroWEG**, and my professional goal is to become a **Front-End Developer**, creating interfaces that combine functionality, clarity, and a great user experience.
 
-Quero desenvolver soluções orientadas às necessidades dos usuários, com atenção a **UI/UX** e à **acessibilidade**, para que todos possam navegar e interagir com autonomia. Busco aprimorar minhas habilidades a cada dia, unindo estudo e prática para transformar conhecimento em interfaces intuitivas e inclusivas.
+I want to develop solutions focused on users' needs, with attention to **UI/UX** and **accessibility**, so everyone can navigate and interact independently. I work to improve my skills every day, combining study and practice to turn knowledge into intuitive and inclusive interfaces.
 
-> “Posso todas as coisas naquele que me fortalece.”
+> "I can do all things through Christ who strengthens me."
 >
-> — *Filipenses 4:13*
+> - *Philippians 4:13*
 
 <br />
 
 <div align="center">
 
-  <h3>Tecnologias e ferramentas</h3>
+  <h3>Technologies &amp; Tools</h3>
 
   <table>
     <tr>
@@ -59,7 +59,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Bancos de dados</strong></td>
+      <td width="145" align="left"><strong>Databases</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/MySQL-202936?style=for-the-badge&amp;logo=mysql&amp;logoColor=38BDF8" alt="MySQL" title="MySQL" />
@@ -69,7 +69,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Infraestrutura</strong></td>
+      <td width="145" align="left"><strong>Infrastructure</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/Docker-202936?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker" title="Docker" />
@@ -85,7 +85,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Redes e IoT</strong></td>
+      <td width="145" align="left"><strong>Networking &amp; IoT</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-202936?style=for-the-badge&amp;logo=cisco&amp;logoColor=1BA0D7" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" />
@@ -97,7 +97,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Design e recursos</strong></td>
+      <td width="145" align="left"><strong>Design &amp; Resources</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/Figma-202936?style=for-the-badge&amp;logo=figma&amp;logoColor=F24E1E" alt="Figma" title="Figma" />
@@ -110,7 +110,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Versionamento</strong></td>
+      <td width="145" align="left"><strong>Version Control</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/Git-202936?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" title="Git" />
@@ -121,7 +121,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>Ferramentas</strong></td>
+      <td width="145" align="left"><strong>Tools</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/Notion-202936?style=for-the-badge&amp;logo=notion&amp;logoColor=FFFFFF" alt="Notion" title="Notion" />
@@ -134,7 +134,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
       </td>
     </tr>
     <tr>
-      <td width="145" align="left"><strong>IDE's</strong></td>
+      <td width="145" align="left"><strong>IDEs</strong></td>
       <td width="605" align="left">
         <p>
         <img src="https://img.shields.io/badge/VS_Code-202936?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=58A6FF" alt="VS Code" title="VS Code" />
@@ -148,12 +148,12 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
 </div>
 
 
-<h3 align="center">Projetos em destaque</h3>
+<h3 align="center">Featured Projects</h3>
 
-<h4><a href="https://github.com/vendio-systems">01 &nbsp; Vendio</a></h4>
+<h4><a href="https://github.com/vendio-systems">01 -&nbsp;Vendio</a></h4>
 
 <p>
-  Plataforma SaaS que integra ERP e e-commerce para simplificar a gestão de pequenos negócios, reunindo vendas, produtos, estoque, clientes e finanças em um único ambiente.
+  A SaaS platform that integrates ERP and e-commerce to simplify small-business management, bringing sales, products, inventory, customers, and finances together in one place.
 </p>
 
 <p>
@@ -164,7 +164,7 @@ Quero desenvolver soluções orientadas às necessidades dos usuários, com aten
 </p>
 
 <p>
-  <sub><a href="https://github.com/vendio-systems/vendio_frontend">Ver código</a>&nbsp; · &nbsp;<a href="https://vendiosystems.vercel.app/">Visitar site ↗</a></sub>
+  <sub><a href="https://github.com/vendio-systems/vendio_frontend">View code</a>&nbsp; &middot; &nbsp;<a href="https://vendiosystems.vercel.app/">Visit website &rarr;</a></sub>
 </p>
 
-<!-- Recursos visuais externos: Readme Typing SVG, Devicon, Simple Icons e Shields.io. -->
+<!-- External visual assets: Readme Typing SVG, Devicon, Simple Icons, and Shields.io. -->
